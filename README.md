@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Adam Salhi 👋
 
-<!--
-**P3pyno/P3pyno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master's Student in Computer Science and Technology  
+🏫 Harbin Institute of Technology (Shenzhen)  
+🔬 Research Focus: AI-Generated Image Detection, Computer Vision, and Image Forensics  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a master's student interested in computer vision, deep learning, and image forensics.  
+My current work focuses on detecting AI-generated images using multi-level features such as frequency, texture, and semantic information.
+
+---
+
+## Research Interests
+
+- AI-Generated Image Detection
+- Computer Vision
+- Image Forensics
+- Semantic Segmentation
+- Multi-Object Tracking
+
+---
+
+## Featured Work
+
+- AI-generated image detection using multi-branch feature fusion
+- Semantic segmentation benchmarking with U-Net and DeepLabV3+
+- Real-time object tracking with YOLOv8 and SORT
+- Digital image manipulation detection
+- Intelligent traffic monitoring systems
+
+---
+
+## Tech Stack
+
+- Python
+- PyTorch
+- OpenCV
+- Scikit-learn
+- NumPy
+- Pandas
+- Transformers
+- YOLOv8
+
+---
+
+## Contact
+
+- Email: adam25hitsz@gmail.com
